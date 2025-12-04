@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #770f0f;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    color: white;
+}
+
+.formulario {
+    background: rgb(0, 0, 0);
+    padding: 20px 25px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.formulario h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.formulario input {
+    width: 100%;
+    margin-top: 4px;
+    padding: 6px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    background: #ccc;
+}
